@@ -123,6 +123,7 @@ Table of Contents:
 - [Higangssh/homebutler](https://github.com/Higangssh/homebutler) (425 Go) - HomeButler is a homelab management tool that uses AI agents and structured interfaces to monitor, diagnose, and automate operations for self-hosted applications and services.
 - [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) (261 Python) - MCP server exposing the full Zabbix API to AI assistants such as Claude and Codex, letting them query and manage monitoring data through 256 tools.
 - [openocta/openocta](https://github.com/openocta/openocta) (3268 TypeScript) - Desktop AIOps agent for Windows and macOS that runs auto inspection, alert analysis, data Q&A and remediation across monitoring, log, container, database and cloud tooling from natural-language instructions.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [TangGee/aiopsterm](https://github.com/TangGee/aiopsterm) (347 TypeScript) - A multi-tab terminal workspace for DevOps that embeds AI coding/ops agents, SSH jump-server access, Kubernetes browsing and natural-language database queries.
 - [WeOps-Lab/OpsPilot](https://github.com/WeOps-Lab/OpsPilot) (195 TypeScript) - OpsPilot is an open-source intelligent operation and maintenance assistant that uses deep learning and LLM technology to link various O&M systems for enhanced capabilities.
 
